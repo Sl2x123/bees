@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#a0bf5d">
+  <meta name="robots" content="noindex">
+  <title>Друзья-пчёлки</title>
+  <style>
+    html, body { height: 100%; margin: 0; overflow: hidden; background: #a0bf5d; }
+    html { overscroll-behavior: none; touch-action: manipulation; -webkit-tap-highlight-color: transparent; -webkit-text-size-adjust: 100%; }
+    canvas, #sound { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+    canvas { display: block; touch-action: none; }
+    p { margin: 0; padding: 32px; font: 1.125rem/1.5 ui-serif, Georgia, serif; color: #2e2013; }
+    #sound {
+      position: fixed; right: calc(16px + env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom));
+      width: 44px; height: 44px; padding: 10px; border: 0; border-radius: 50%;
+      background: #faf9f5; color: #2e2013; cursor: pointer;
+      touch-action: manipulation; transition: transform 120ms ease-out;
+    }
+    #sound:active { transform: scale(0.94); }
+    #sound:focus-visible { outline: 3px solid #2e2013; outline-offset: 3px; }
+    #sound svg { display: block; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+    #sound.on .off { display: none; }
+  </style>
+</head>
+<body>
+  <script src="js/three.min.js"></script>
+  <script src="js/faces.js"></script>
+  <script src="js/bee.js"></script>
+  <script src="js/flight.js"></script>
+  <script src="js/play.js"></script>
+  <script src="js/scene.js"></script>
+  <script src="js/music.js"></script>
+</body>
+</html>
